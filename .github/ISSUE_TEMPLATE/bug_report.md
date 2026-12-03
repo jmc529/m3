@@ -1,32 +1,38 @@
 ---
 name: Bug report
-about: Create a report to help us improve
-title: "[ISSUE]"
+about: Report something that is broken or behaves unexpectedly
+title: '[BUG]'
 labels: bug
 assignees: jmc529
-
 ---
 
-**Describe the bug**
-A clear and concise description of what the bug is.
+**What happened?**
+A clear and concise description of the bug.
 
-**To Reproduce**
-Steps to reproduce the behavior:
+**Steps to reproduce**
+
 1. Go to '...'
-2. Click on '....'
-3. Do something else '....'
+2. Click on '...'
+3. Do something else '...'
 4. See error
 
 **Expected behavior**
-A clear and concise description of what you expected to happen.
+What did you expect to happen?
 
-**Screenshots**
-If applicable, add screenshots to help explain your problem.
+**Actual behavior**
+What actually happened?
 
-**Desktop (please complete the following information):**
- - OS: [e.g. windows]
- - Browser [e.g. chrome, firefox]
- - Version [e.g. 0.1.0]
+**Environment**
+
+- M3 version: [e.g. 0.1.0]
+- Provider: [Spotify / Bandcamp / other]
+- Browser: [Firefox / Chrome / other]
+- Browser version:
+- OS:
+
+**Logs or screenshots**
+Paste relevant console errors or add screenshots. Do not include access tokens,
+refresh tokens, or other secrets.
 
 **Additional context**
-Add any other context about the problem here.
+Anything else that might help reproduce or diagnose the issue.
