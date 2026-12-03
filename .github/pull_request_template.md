@@ -16,20 +16,6 @@ Closes #
 - [ ] test
 - [ ] spike
 
-## Scope
-
-- Branch:
-- Significant files (max 5):
-  -
-  -
-  -
-  -
-  -
-
-- [ ] This PR changes no more than five significant files.
-- [ ] Mechanical renames/formatting are isolated from logic changes.
-- [ ] There are no unrelated changes.
-
 ## Testing
 
 - [ ] `npm run lint`
