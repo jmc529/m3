@@ -8,7 +8,7 @@
 	"permissions": [
 		"identity",
 		"storage",
-		"notifications",
+		"notifications"
 	],
 	"icons": {
 		"48": "resources/icons/icon.svg",
@@ -21,7 +21,7 @@
 		}
 	},
 	"background": {
-		"page": "background/Background.html"
+		"page": "background/background.html"
 	},
 	"browser_action": {
 		"default_title": "M3",
