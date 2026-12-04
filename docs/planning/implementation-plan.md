@@ -397,7 +397,8 @@ These are existing issues, not reasons to expand unrelated PRs.
 
 - `vite-plugin-web-extension` vs WXT.
 - Svelte 5 vs Svelte 4. Default to Svelte 5 unless a required tool is not ready.
-- TypeScript strictness and migration pace.
+- TypeScript: adopted for `src/core` and tests with strict checking. Legacy
+  runtime files remain JavaScript until their migration PR.
 - Manifest V3 go/no-go after the spike.
 - Which second provider has realistic API access.
 - Cross-provider queue behavior: switch active provider vs deep-link fallback.

@@ -3,15 +3,12 @@ module.exports = {
   env: {
     browser: true,
     node: true,
-    es6: true,
+    es2021: true,
   },
   parserOptions: {
-    parser: 'babel-eslint',
     sourceType: 'module',
-    ecmaVersion: 8,
+    ecmaVersion: 2021,
   },
-  extends: ['prettier', 'plugin:prettier/recommended'],
-  plugins: ['prettier'],
-  // add your custom rules here
+  extends: ['prettier'],
   rules: {},
 }
