@@ -1,4 +1,4 @@
-import { generateChallenge, generateVerifier } from './Crypto.js'
+import { generateChallenge, generateVerifier } from './crypto.js'
 const CLIENT_ID = '712b025e116445769d4843ae4a2e60eb'
 
 /** VARIABLES **/
