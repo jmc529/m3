@@ -1,6 +1,6 @@
-import { Webplayer } from './Webplayer.js'
-import { getAccessToken } from './oauth/SpotifyAuthorization.js'
-import { Song } from '../popup/Song.js'
+import { Webplayer } from './webplayer.js'
+import { getAccessToken } from './oauth/spotify-authorization.js'
+import { Song } from '../popup/song.js'
 
 let interval, songId, webplayer
 

@@ -1,4 +1,4 @@
-import { Song } from './Song.js'
+import { Song } from './song.js'
 
 /* Sections */
 const SIGN_IN = document.getElementById('sign-in')

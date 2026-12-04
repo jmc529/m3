@@ -25,17 +25,17 @@
 	},
 	"browser_action": {
 		"default_title": "M3",
-		"default_popup": "popup/Player.html",
+		"default_popup": "popup/player.html",
 		"browser_style": true,
 		"theme_icons": [
 			{
-				"dark": "resources/icons/iconLightTheme.svg",
-				"light": "resources/icons/iconDarkTheme.svg",
+				"dark": "resources/icons/icon-light-theme.svg",
+				"light": "resources/icons/icon-dark-theme.svg",
 				"size": 16
 			},
 			{
-				"dark": "resources/icons/iconLightTheme.svg",
-				"light": "resources/icons/iconDarkTheme.svg",
+				"dark": "resources/icons/icon-light-theme.svg",
+				"light": "resources/icons/icon-dark-theme.svg",
 				"size": 32
 			}
 		]
@@ -73,7 +73,7 @@
 		}
 	},
 	"options_ui": {
-		"page": "options/Options.html",
+		"page": "options/options.html",
 		"browser_style": true
 	}
 }
